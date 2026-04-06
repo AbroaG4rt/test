@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="JLPT Practice Test platform. Take your exam.">
+  <title>Test - JLPT Practice Test</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body data-page="test">
+  <div class="container" style="margin-top: 30px; margin-bottom: 30px;">
+    <div class="test-header">
+      <div>
+        <h1>JLPT N5 Practice Test</h1>
+        <p class="subtitle" style="text-align: left; margin-bottom: 0;">Candidate: <span id="userNameDisplay" style="font-weight: 700; color: var(--primary);"></span></p>
+      </div>
+      <button id="logoutBtn" class="btn btn-secondary" style="width: auto; padding: 10px 20px; font-size: 14px;">Logout</button>
+    </div>
+    
+    <div class="progress-container">
+      <div id="progressBar" class="progress-bar"></div>
+    </div>
+    
+    <div id="testContainer">
+      <p style="text-align: center; color: var(--text-muted); padding: 40px;">Loading questions...</p>
+    </div>
+    
+    <button id="submitTestBtn" class="btn" style="margin-top: 32px; font-size: 18px; padding: 16px;">Submit Test</button>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
